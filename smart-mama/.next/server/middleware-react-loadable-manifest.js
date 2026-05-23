@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"pages\\\\index.jsx -> ../src/SmartMama.jsx\":{\"id\":\"pages\\\\index.jsx -> ../src/SmartMama.jsx\",\"files\":[\"static/chunks/src_SmartMama_jsx.js\"]}}"
