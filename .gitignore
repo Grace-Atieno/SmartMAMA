@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+.env.local
+dist/
+/.idea
+/.vscode
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+*.local
